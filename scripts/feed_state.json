@@ -503,7 +503,331 @@
       "source": "PubMed",
       "date": "2026-06-06",
       "file": "2026-06-06-an-expert-consensus-based-review-of-considerations-for-developing-a-quality-mana.md"
+    },
+    "b1b56c01c019f2b1": {
+      "title": "Weekly OHDSI Digest - December 21, 2026",
+      "source": "OHDSI Forums",
+      "date": "2026-12-21",
+      "file": "2026-12-21-weekly-ohdsi-digest---december-21-2026.md"
+    },
+    "0d9dbc7c66efb165": {
+      "title": "Guidance about revenue codes from claims: COST table only, or also VISIT_DETAIL?",
+      "source": "OHDSI Forums",
+      "date": "2026-12-18",
+      "file": "2026-12-18-guidance-about-revenue-codes-from-claims-cost-table-only-or-also-visit-detail.md"
+    },
+    "94d9c6e133c02497": {
+      "title": "Job Opportunity: UNC-Chapel Hill Research Informatics Associate (Remote)",
+      "source": "OHDSI Forums",
+      "date": "2026-12-16",
+      "file": "2026-12-16-job-opportunity-unc-chapel-hill-research-informatics-associate-remote.md"
+    },
+    "4f48e1d59d5c8bb5": {
+      "title": "Mismatch in patient count from RWD to OMOP",
+      "source": "OHDSI Forums",
+      "date": "2026-12-15",
+      "file": "2026-12-15-mismatch-in-patient-count-from-rwd-to-omop.md"
+    },
+    "f508ffc9ab79e2e2": {
+      "title": "Weekly OHDSI Digest - December 14, 2026",
+      "source": "OHDSI Forums",
+      "date": "2026-12-14",
+      "file": "2026-12-14-weekly-ohdsi-digest---december-14-2026.md"
+    },
+    "acb2c3a9acc46229": {
+      "title": "JANE Turns 20! Same Classic Look, Brand-New Engine (Now with MCP)",
+      "source": "OHDSI Forums",
+      "date": "2026-12-14",
+      "file": "2026-12-14-jane-turns-20-same-classic-look-brand-new-engine-now-with-mcp.md"
+    },
+    "1d877e66fc414ebd": {
+      "title": "Which data quality checks should I start with after a Synthea-to-OMOP ETL?",
+      "source": "OHDSI Forums",
+      "date": "2026-12-13",
+      "file": "2026-12-13-which-data-quality-checks-should-i-start-with-after-a-synthea-to-omop-etl.md"
+    },
+    "ff7314be7df66428": {
+      "title": "Introducing Myself \u2013 Healthcare Data Engineering, Clinical Analytics and AI",
+      "source": "OHDSI Forums",
+      "date": "2026-12-12",
+      "file": "2026-12-12-introducing-myself-healthcare-data-engineering-clinical-analytics-and-ai.md"
+    },
+    "53372aaa9d86f237": {
+      "title": "Creating plugins for Atlas 3",
+      "source": "OHDSI Forums",
+      "date": "2026-12-11",
+      "file": "2026-12-11-creating-plugins-for-atlas-3.md"
+    },
+    "6f37e62bdaff98b7": {
+      "title": "Weekly OHDSI Digest - December 7, 2026",
+      "source": "OHDSI Forums",
+      "date": "2026-12-07",
+      "file": "2026-12-07-weekly-ohdsi-digest---december-7-2026.md"
+    },
+    "71d270d364d8f890": {
+      "title": "Clinical Trial data variables Coverage",
+      "source": "OHDSI Forums",
+      "date": "2026-12-07",
+      "file": "2026-12-07-clinical-trial-data-variables-coverage.md"
+    },
+    "d3b7af5247ca7717": {
+      "title": "Looking for published OHDSI studies that can run on Eunomia datasets",
+      "source": "OHDSI Forums",
+      "date": "2026-12-02",
+      "file": "2026-12-02-looking-for-published-ohdsi-studies-that-can-run-on-eunomia-datasets.md"
+    },
+    "e4b8bea5cbb8307e": {
+      "title": "Weekly OHDSI Digest - November 30, 2026",
+      "source": "OHDSI Forums",
+      "date": "2026-11-30",
+      "file": "2026-11-30-weekly-ohdsi-digest---november-30-2026.md"
+    },
+    "4e69b074d6efe008": {
+      "title": "How to download SNOMED CT UK clinical extension vocab?",
+      "source": "OHDSI Forums",
+      "date": "2026-11-26",
+      "file": "2026-11-26-how-to-download-snomed-ct-uk-clinical-extension-vocab.md"
+    },
+    "72dd539a6487fd8a": {
+      "title": "Weekly OHDSI Digest - November 23, 2026",
+      "source": "OHDSI Forums",
+      "date": "2026-11-23",
+      "file": "2026-11-23-weekly-ohdsi-digest---november-23-2026.md"
+    },
+    "e705643d88793140": {
+      "title": "How to map comorbidities with missing start dates in OMOP CDM?",
+      "source": "OHDSI Forums",
+      "date": "2026-11-19",
+      "file": "2026-11-19-how-to-map-comorbidities-with-missing-start-dates-in-omop-cdm.md"
+    },
+    "0a30c297fd74a0ed": {
+      "title": "EDI: Maps-to coverage vs. HIRA\u2019s official EDI\u2013SNOMED CT mapping tables (2021\u20132025)",
+      "source": "OHDSI Forums",
+      "date": "2026-11-17",
+      "file": "2026-11-17-edi-maps-to-coverage-vs-hiras-official-edisnomed-ct-mapping-tables-20212025.md"
+    },
+    "267b0ae6e3efc59f": {
+      "title": "Extending OMOP for Physiological Time-Series Research and Inflammation-Related Mental Health",
+      "source": "OHDSI Forums",
+      "date": "2026-11-17",
+      "file": "2026-11-17-extending-omop-for-physiological-time-series-research-and-inflammation-related-m.md"
+    },
+    "8fdec09eeb49182a": {
+      "title": "Request for Collaborators: Study on Data Quality Tools",
+      "source": "OHDSI Forums",
+      "date": "2026-11-17",
+      "file": "2026-11-17-request-for-collaborators-study-on-data-quality-tools.md"
+    },
+    "03f99f7c7c5106f9": {
+      "title": "Request for Collaborators: Data Quality Tools Characterisation",
+      "source": "OHDSI Forums",
+      "date": "2026-11-17",
+      "file": "2026-11-17-request-for-collaborators-data-quality-tools-characterisation.md"
+    },
+    "edc4f108531e3288": {
+      "title": "Weekly OHDSI Digest - November 16, 2026",
+      "source": "OHDSI Forums",
+      "date": "2026-11-16",
+      "file": "2026-11-16-weekly-ohdsi-digest---november-16-2026.md"
+    },
+    "887a48e52351bd28": {
+      "title": "Error in data.ohdsi.org, full disk",
+      "source": "OHDSI Forums",
+      "date": "2026-11-16",
+      "file": "2026-11-16-error-in-dataohdsiorg-full-disk.md"
+    },
+    "c7f7675c719cc0df": {
+      "title": "[EDI \uc5b4\ud718] ATHENA EDI(2026-01\ud310)\uc640 \uc2ec\ud3c9\uc6d0 EDI-SNOMED CT \ub9e4\ud551 \uc804 \uacf5\uac1c\ubd84(2021~2025) \ub300\uc870 \u2014 2022~2024 \uacf5\uac1c\ubd84 \ubbf8\ubc18\uc601",
+      "source": "OHDSI Forums",
+      "date": "2026-11-13",
+      "file": "2026-11-13-edi-\uc5b4\ud718-athena-edi2026-01\ud310\uc640-\uc2ec\ud3c9\uc6d0-edi-snomed-ct-\ub9e4\ud551-\uc804-\uacf5\uac1c\ubd8420212025-\ub300\uc870-20222024-\uacf5\uac1c\ubd84-\ubbf8\ubc18.md"
+    },
+    "8a53bf68cd5d42c4": {
+      "title": "Independent Researcher Exploring Anxiety, Autonomic Regulation, and OMOP",
+      "source": "OHDSI Forums",
+      "date": "2026-11-12",
+      "file": "2026-11-12-independent-researcher-exploring-anxiety-autonomic-regulation-and-omop.md"
+    },
+    "8cabed1cd7ba0a0d": {
+      "title": "Limited Competition: Institutional Development Award (IDeA) for Clinical &amp; Translational Research (CTR) (P30 - CT Optional)",
+      "source": "Grants.gov",
+      "date": "2026-08-19",
+      "file": "2026-08-19-limited-competition-institutional-development-award-idea-for-clinical-amp-transl.md"
+    },
+    "af403b7359df23ea": {
+      "title": "HEAL Initiative: Non-addictive Analgesic Therapeutics Development [Small Molecules and Biologics] to Treat Pain (UG3/UH3 Clinical Trial Optional)",
+      "source": "Grants.gov",
+      "date": "2026-06-16",
+      "file": "2026-06-16-heal-initiative-non-addictive-analgesic-therapeutics-development-small-molecules.md"
+    },
+    "3d733c2a3560e1f0": {
+      "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+      "source": "Grants.gov",
+      "date": "2026-12-04",
+      "file": "2026-12-04-pragmatic-trials-conducted-in-health-care-and-public-health-settings-ug3uh3-clin.md"
+    },
+    "24c4b4d9db933ae3": {
+      "title": "HIV/AIDS Clinical Trials Network Leadership and Operations Centers (UM1 Clinical Trial Required)",
+      "source": "Grants.gov",
+      "date": "2026-11-20",
+      "file": "2026-11-20-hivaids-clinical-trials-network-leadership-and-operations-centers-um1-clinical-t.md"
+    },
+    "b5a390f8a4e7b7a3": {
+      "title": "Advancing Real-World Effectiveness Evidence for Rapid-Acting Psychotropic Interventional Drugs (RAPIDs) (UM1 Clinical Trial Required)",
+      "source": "Grants.gov",
+      "date": "2026-11-12",
+      "file": "2026-11-12-advancing-real-world-effectiveness-evidence-for-rapid-acting-psychotropic-interv.md"
+    },
+    "3e7b3737a723096f": {
+      "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+      "source": "Grants.gov",
+      "date": "2026-12-07",
+      "file": "2026-12-07-heal-initiative-pain-management-effectiveness-research-network-clinical-trial-pl.md"
+    },
+    "69316b46dee577ee": {
+      "title": "Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 Clinical Trial Optional)",
+      "source": "Grants.gov",
+      "date": "2026-12-03",
+      "file": "2026-12-03-morris-k-udall-discovery-centers-without-walls-dcwow-for-parkinsons-disease-rese.md"
+    },
+    "ba611959e58fe94a": {
+      "title": "Funded: Methods Training for Comparative Effectiveness Research in Cancer",
+      "source": "NIH Reporter",
+      "date": "2026-12-21",
+      "file": "2026-12-21-funded-methods-training-for-comparative-effectiveness-research-in-cancer.md"
+    },
+    "82bfb97340c663e2": {
+      "title": "Funded: Toward Automated, Scalable Knowledge Engineering for Real World Data Using Clinical Terminologies",
+      "source": "NIH Reporter",
+      "date": "2026-12-21",
+      "file": "2026-12-21-funded-toward-automated-scalable-knowledge-engineering-for-real-world-data-using.md"
+    },
+    "9695ea415c14b408": {
+      "title": "Funded: Real-world Evidence to Inform Decisions for Hypertension Treatment Escalation",
+      "source": "NIH Reporter",
+      "date": "2026-12-21",
+      "file": "2026-12-21-funded-real-world-evidence-to-inform-decisions-for-hypertension-treatment-escala.md"
+    },
+    "199d0c9436296da1": {
+      "title": "Funded: Networked trial emulation framework for causal effects of Glucagon-Like Peptide-1 Receptor Agonists on Mental Health Outcomes",
+      "source": "NIH Reporter",
+      "date": "2026-12-21",
+      "file": "2026-12-21-funded-networked-trial-emulation-framework-for-causal-effects-of-glucagon-like-p.md"
+    },
+    "e97005ad0a7f6de2": {
+      "title": "Funded: Data Coordination and Innovation Hub",
+      "source": "NIH Reporter",
+      "date": "2026-12-21",
+      "file": "2026-12-21-funded-data-coordination-and-innovation-hub.md"
+    },
+    "f512d9607bde6a47": {
+      "title": "Harnessing Digital Health Technologies To Support Patient-Centered Comparative Clinical Effectiveness Research PCORI Funding Announcement -- Cycle 1 2027",
+      "source": "PCORI",
+      "date": "2027-05-04",
+      "file": "2027-05-04-harnessing-digital-health-technologies-to-support-patient-centered-comparative-c.md"
+    },
+    "a82efdff0be4a9fe": {
+      "title": "Broad Pragmatic Studies PCORI Funding Announcement -- Cycle 1 2027",
+      "source": "PCORI",
+      "date": "2027-05-04",
+      "file": "2027-05-04-broad-pragmatic-studies-pcori-funding-announcement----cycle-1-2027.md"
+    },
+    "a86ede2eecdad99d": {
+      "title": "Phased Large Awards for Comparative Effectiveness Research PCORI Funding Announcement -- Cycle 1 2027",
+      "source": "PCORI",
+      "date": "2027-05-04",
+      "file": "2027-05-04-phased-large-awards-for-comparative-effectiveness-research-pcori-funding-announc.md"
+    },
+    "44b6cc353c36c64e": {
+      "title": "Improving Methods for Conducting Patient-Centered Comparative Clinical Effectiveness Research PCORI Funding Announcement -- Cycle 1 2027",
+      "source": "PCORI",
+      "date": "2027-05-04",
+      "file": "2027-05-04-improving-methods-for-conducting-patient-centered-comparative-clinical-effective.md"
+    },
+    "c4aa119a5f337833": {
+      "title": "Advancing the Science of Engagement in Research PCORI Funding Announcement -- Cycle 1 2027",
+      "source": "PCORI",
+      "date": "2027-05-04",
+      "file": "2027-05-04-advancing-the-science-of-engagement-in-research-pcori-funding-announcement----cy.md"
+    },
+    "6b58d7ceeca9c59f": {
+      "title": "Open Competition: Implementation of Findings From PCORI&#039;s Research Investments PCORI Funding Announcement -- Cycle 1 2027",
+      "source": "PCORI",
+      "date": "2027-05-04",
+      "file": "2027-05-04-open-competition-implementation-of-findings-from-pcori039s-research-investments-.md"
+    },
+    "99a76b339e6eba49": {
+      "title": "Limited Competition PCORI Funding Announcement: Implementation Awards -- Cycle 1 2027",
+      "source": "PCORI",
+      "date": "2027-05-04",
+      "file": "2027-05-04-limited-competition-pcori-funding-announcement-implementation-awards----cycle-1-.md"
+    },
+    "7e3a8901473e1348": {
+      "title": "Engagement Award: Advancing Engagement and Readiness for Patient-Centered Comparative Clinical Effectiveness Research (CER) -- Spring 2027 Cycle",
+      "source": "PCORI",
+      "date": "2027-04-01",
+      "file": "2027-04-01-engagement-award-advancing-engagement-and-readiness-for-patient-centered-compara.md"
+    },
+    "ee0863ef7ec18161": {
+      "title": "Engagement Award: Dissemination Initiative -- Spring 2027 Cycle",
+      "source": "PCORI",
+      "date": "2027-04-01",
+      "file": "2027-04-01-engagement-award-dissemination-initiative----spring-2027-cycle.md"
+    },
+    "4df3a7fc8d4fdf5a": {
+      "title": "Engagement Award: Convening Support -- Spring 2027 Cycle",
+      "source": "PCORI",
+      "date": "2027-04-01",
+      "file": "2027-04-01-engagement-award-convening-support----spring-2027-cycle.md"
+    },
+    "6646eda429e826b4": {
+      "title": "Engagement Award: Capacity Building -- Spring 2027 Cycle",
+      "source": "PCORI",
+      "date": "2027-04-01",
+      "file": "2027-04-01-engagement-award-capacity-building----spring-2027-cycle.md"
+    },
+    "026c21841a80c75e": {
+      "title": "Broad Pragmatic Studies Supplemental Funding Announcement (SFA) to Support Studies within a Study Focused on Developing and Validating Measures to Advance the Science of Engagement in Research -- Cycle 1 2027 (Invitation Only)",
+      "source": "PCORI",
+      "date": "2027-05-04",
+      "file": "2027-05-04-broad-pragmatic-studies-supplemental-funding-announcement-sfa-to-support-studies.md"
+    },
+    "d48852f056a34ba1": {
+      "title": "Mavacamten Treatment in Patients with Obstructive Hypertrophic Cardiomyopathy: Real-World Evidence vs. Clinical Trials",
+      "source": "PubMed",
+      "date": "2026-12-21",
+      "file": "2026-12-21-mavacamten-treatment-in-patients-with-obstructive-hypertrophic-cardiomyopathy-re.md"
+    },
+    "0278ac146dba84ed": {
+      "title": "Pneumothorax Incidence in Patients With Chronic Lung Comorbidities Receiving Continuous Positive Airway Pressure and Noninvasive Ventilation: A Retrospective Observational Study in a District General Hospital",
+      "source": "PubMed",
+      "date": "2026-11-01",
+      "file": "2026-11-01-pneumothorax-incidence-in-patients-with-chronic-lung-comorbidities-receiving-con.md"
+    },
+    "a2184308ee6ae455": {
+      "title": "Trustworthy AI-enabled clinical evidence generation: Multimodal foundation models, real-world evidence, and causal safeguards",
+      "source": "PubMed",
+      "date": "2026-12-21",
+      "file": "2026-12-21-trustworthy-ai-enabled-clinical-evidence-generation-multimodal-foundation-models.md"
+    },
+    "b0d582566c8dd30d": {
+      "title": "Real-world utilization of romosozumab in Sweden, Denmark and Norway: results from the ROmosozumab in Scandinavia real-world Evidence Study (ROSES)",
+      "source": "PubMed",
+      "date": "2026-12-19",
+      "file": "2026-12-19-real-world-utilization-of-romosozumab-in-sweden-denmark-and-norway-results-from-.md"
+    },
+    "78b6cd18343ffa97": {
+      "title": "Comparative cardiovascular safety of romosozumab versus bisphosphonates in osteoporosis: real-world evidence from a propensity-matched cohort",
+      "source": "PubMed",
+      "date": "2026-12-19",
+      "file": "2026-12-19-comparative-cardiovascular-safety-of-romosozumab-versus-bisphosphonates-in-osteo.md"
+    },
+    "ad7f09e3fdc6a1c1": {
+      "title": "Rapid progression to severe ICANS following symptom onset: real-world evidence to inform CAR T-cell nursing practice",
+      "source": "PubMed",
+      "date": "2026-12-12",
+      "file": "2026-12-12-rapid-progression-to-severe-icans-following-symptom-onset-real-world-evidence-to.md"
     }
   },
-  "last_fetch": "2026-06-08T15:49:02.345978+00:00"
+  "last_fetch": "2026-12-21T20:48:27.502762+00:00"
 }
